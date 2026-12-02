@@ -1,8 +1,8 @@
 {
-    "version": "4.2.3",
+    "version": "4.3.0",
     "description": "MinerU: A high-quality tool for convert PDF to Markdown and JSON.",
     "homepage": "https://github.com/opendatalab/MinerU",
-    "url": "https://github.com/opendatalab/MinerU/releases/download/mineru-4.2.3-released/mineru-4.2.3-py3-none-any.whl",
+    "url": "https://github.com/opendatalab/MinerU/releases/download/mineru-4.3.0-released/mineru-4.3.0-py3-none-any.whl",
     "notes": [
         "https://github.com/opendatalab/MinerU ",
         "- usage webui: ",
@@ -43,7 +43,7 @@
             "mineru-kit"
         ]
     ],
-    "hash": "d73e1e01deef1cee569674e7dcb322c65b6e5be1ab5c8031bbe3cbd9a022fa9b",
+    "hash": "01db1535ac152a21c80fdca3fc5ac505aaf2cd2f4587076be091ce339c1799bf",
     "checkver": {
         "url": "https://api.github.com/repos/opendatalab/MinerU/releases/latest",
         "jsonpath": "$.tag_name",
